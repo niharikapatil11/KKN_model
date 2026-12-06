@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Heart stroke prediction by niharika</h1>
+        <p class="subtitle">Provide the following details</p>
+
+        <form>
+
+            <div class="form-group">
+                <label>Age</label>
+                <div class="range-value">40</div>
+                <input type="range" min="18" max="100" value="40">
+            </div>
+
+            <div class="form-group">
+                <label>SEX</label>
+                <select>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Chest Pain Type</label>
+                <select>
+                    <option>ATA</option>
+                    <option>NAP</option>
+                    <option>TA</option>
+                    <option>ASY</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Resting Blood Pressure (mm, Hg)</label>
+                <input type="number" value="120" min="80" max="200">
+            </div>
+
+            <div class="form-group">
+                <label>Cholesterol (mg/dL)</label>
+                <input type="number" value="200" min="100" max="600">
+            </div>
+
+            <div class="form-group">
+                <label>Fasting Blood Sugar > 120 mg/dL</label>
+                <select>
+                    <option>0</option>
+                    <option>1</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Resting ECG</label>
+                <select>
+                    <option>Normal</option>
+                    <option>ST</option>
+                    <option>LVH</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Maximum Heart Rate</label>
+                <div class="range-value">150</div>
+                <input type="range" min="60" max="220" value="150">
+            </div>
+
+            <div class="form-group">
+                <label>Exercise Induced Angina</label>
+                <select>
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Oldpeak (ST Depression)</label>
+                <input type="number" value="1.0" min="0" max="6" step="0.1">
+            </div>
+
+            <div class="form-group">
+                <label>ST Slope</label>
+                <select>
+                    <option>Up</option>
+                    <option>Flat</option>
+                    <option>Down</option>
+                </select>
+            </div>
+
+            <button type="button">Predict</button>
+
+        </form>
+    </div>
+
+</body>
